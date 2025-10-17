@@ -1,0 +1,10 @@
+jumlah html 1
+jumlah css 0
+50ef530 (HEAD -> master) kalamai lamak bana
+b361d7c kalamai
+d635ebe tujuanhidup
+b638c6a tambah file index.html
+
+index.html
+kalamai
+tujuanhidup
